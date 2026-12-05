@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Management — Privacy Policy &amp; Terms</title>
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap" style="padding-bottom:40px">
+  <div class="top"><div class="brand"><img src="logo.svg" alt=""><div><b id="nm">Business Management</b><small id="tg"></small></div></div></div>
+  <div class="actions"><a class="btn" href="#privacy">Privacy Policy</a><a class="btn" href="#terms">Terms</a><a class="btn" href="#disclaimer">Disclaimer</a></div>
+  <div class="card legal" id="privacy"></div>
+  <div class="card legal" id="terms"></div>
+  <div class="card legal" id="disclaimer"></div>
+  <p class="foot">Developed by <b id="co"></b></p>
+</div>
+<script src="config.js"></script>
+<script src="legal.js"></script>
+<script>
+  var C = window.BARKAT_CONFIG, L = window.BARKAT_LEGAL(C);
+  ["privacy","terms","disclaimer"].forEach(function (k) { document.getElementById(k).innerHTML = L[k]; });
+  document.getElementById("nm").textContent = C.APP_NAME; document.getElementById("tg").textContent = C.TAGLINE; document.getElementById("co").textContent = C.COMPANY;
+</script>
+</body>
+</html>
